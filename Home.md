@@ -8,7 +8,7 @@ Members of the team are:
 
 We are working with:
 - Backend: Java + Spring Boot
-- Frontend: Vue.js +Axios
+- Frontend: Vue.js + Axios
 - RDBMS: PostgreSQL 
 - Integration server: TravisCI
 - Platform for deployment: Heroku
